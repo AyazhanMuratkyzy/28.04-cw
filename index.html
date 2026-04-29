@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: rgb(234, 234, 234);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 30px;
+            border-bottom: 1px solid gray;
+        }
+
+        nav {
+            display: flex;
+        }
+
+        .white {
+            width: 300px;
+            height: 40px;
+            background-color: white;
+            border-radius: 7px;
+            border: none;
+        }
+
+        .black {
+            width: 100px;
+            height: 40px;
+            background-color: black;
+            color: white;
+            border-radius: 7px;
+            border: none;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .top {
+            background-color: white;
+            margin-top: 30px;
+        }
+
+        .top p {
+            color: gray;
+        }
+
+        .navs {
+            display: flex;
+            justify-content: space-between;
+            margin: 40px;
+        }
+
+        .container button {
+            width: 120px;
+            height: 30px;
+            background-color: royalblue;
+            color: white;
+            border: none;
+            border-radius: 50px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .elements {
+            display: flex;
+            flex-direction: column;
+            width: 700px;
+            justify-content: center;
+            align-items: center;
+            /* margin-left: 400px; */
+            gap: 10px;
+        }
+
+        .imghid {
+            display: none;
+        }
+
+        .mob {
+            display: none;
+        }
+
+        @media screen and (max-width:500px) {
+            header {
+                display: none;
+            }
+
+            ul {
+                display: none;
+            }
+
+            .imghid {
+                display: block;
+            }
+
+            .container {
+                display: block;
+                width: auto;
+            }
+
+            .desk {
+                display: none;
+            }
+
+            .mob {
+                display: block;
+                width: 400px;
+                justify-content: center;
+                align-items: center;
+                margin-left: 0px;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <p>Choose another country or region to see specific to your location</p>
+        <div class="right">
+            <nav>
+                <ul class="nav-link">
+                    <button class="white">Kazakhstan</button>
+                    <div class="link-dropdown hidden">
+                        <button class="white">Other country</button>
+                    </div>
+                </ul>
+                <ul class="nav-link">
+                    <button class="black">Continue</button>
+                    <div class="link-dropdown hidden">
+                        <h2>Mac</h2>
+                        <h2>IPad</h2>
+                        <h2>IPhone</h2>
+                        <h2>Watch</h2>
+                        <h2>Airpods</h2>
+                    </div>
+                </ul>
+                <img src="x.icon.jpg" style="width: 30px; height: 30px;">
+            </nav>
+        </div>
+    </header>
+
+    <div class="top">
+
+        <div class="navs">
+            <img src="apple.logo.png" style="width: 25px; height: 25px;">
+            <ul class="link-nav">
+                <p>Mac</p>
+                <div class="dropdown-link hidden">
+                    <span>Explore Mac</span>
+                    <h2>Explore all Mac</h2>
+                    <h2>Mackbook Air</h2>
+                    <h2>MAckbook Pro</h2>
+                    <h2>iMac</h2>
+                    <h2>Mac mini</h2>
+                    <h2>Mac Studio</h2>
+                    <h2>Displays</h2>
+                </div>
+            </ul>
+            <ul class="link-nav">
+                <p>iPad</p>
+                <div class="dropdown-link hidden">
+                    <span>Explore Mac</span>
+                    <h2>Explore all Mac</h2>
+                    <h2>Mackbook Air</h2>
+                    <h2>MAckbook Pro</h2>
+                    <h2>iMac</h2>
+                    <h2>Mac mini</h2>
+                    <h2>Mac Studio</h2>
+                    <h2>Displays</h2>
+                </div>
+            </ul>
+            <ul class="link-nav">
+                <p>iPhone</p>
+                <div class="dropdown-link hidden">
+                    <span>Explore Mac</span>
+                    <h2>Explore all Mac</h2>
+                    <h2>Mackbook Air</h2>
+                    <h2>MAckbook Pro</h2>
+                    <h2>iMac</h2>
+                    <h2>Mac mini</h2>
+                    <h2>Mac Studio</h2>
+                    <h2>Displays</h2>
+                </div>
+            </ul>
+            <ul class="link-nav">
+                <p>Watch</p>
+                <div class="dropdown-link hidden">
+                    <span>Explore Mac</span>
+                    <h2>Explore all Mac</h2>
+                    <h2>Mackbook Air</h2>
+                    <h2>MAckbook Pro</h2>
+                    <h2>iMac</h2>
+                    <h2>Mac mini</h2>
+                    <h2>Mac Studio</h2>
+                    <h2>Displays</h2>
+                </div>
+            </ul>
+            <ul class="link-nav">
+                <p>Airpods</p>
+                <div class="dropdown-link hidden">
+                    <span>Explore Mac</span>
+                    <h2>Explore all Mac</h2>
+                    <h2>Mackbook Air</h2>
+                    <h2>MAckbook Pro</h2>
+                    <h2>iMac</h2>
+                    <h2>Mac mini</h2>
+                    <h2>Mac Studio</h2>
+                    <h2>Displays</h2>
+                </div>
+            </ul>
+            <ul class="link-nav">
+                <p>TV</p>
+                <div class="dropdown-link hidden">
+                    <span>Explore Mac</span>
+                    <h2>Explore all Mac</h2>
+                    <h2>Mackbook Air</h2>
+                    <h2>MAckbook Pro</h2>
+                    <h2>iMac</h2>
+                    <h2>Mac mini</h2>
+                    <h2>Mac Studio</h2>
+                    <h2>Displays</h2>
+                </div>
+            </ul>
+            <ul class="link-nav">
+                <p>Entertainment</p>
+                <div class="dropdown-link hidden">
+                    <span>Explore Mac</span>
+                    <h2>Explore all Mac</h2>
+                    <h2>Mackbook Air</h2>
+                    <h2>MAckbook Pro</h2>
+                    <h2>iMac</h2>
+                    <h2>Mac mini</h2>
+                    <h2>Mac Studio</h2>
+                    <h2>Displays</h2>
+                </div>
+            </ul>
+            <ul class="link-nav">
+                <p>Support</p>
+                <div class="dropdown-link hidden">
+                    <span>Explore Mac</span>
+                    <h2>Explore all Mac</h2>
+                    <h2>Mackbook Air</h2>
+                    <h2>MAckbook Pro</h2>
+                    <h2>iMac</h2>
+                    <h2>Mac mini</h2>
+                    <h2>Mac Studio</h2>
+                    <h2>Displays</h2>
+                </div>
+            </ul>
+            <ul class="link-nav">
+                <p>Where to Buy</p>
+                <div class="dropdown-link hidden">
+                    <span>Explore Mac</span>
+                    <h2>Explore all Mac</h2>
+                    <h2>Mackbook Air</h2>
+                    <h2>MAckbook Pro</h2>
+                    <h2>iMac</h2>
+                    <h2>Mac mini</h2>
+                    <h2>Mac Studio</h2>
+                    <h2>Displays</h2>
+                </div>
+            </ul>
+            <button class="imghid">
+                <img src="menu.png" class="imghid" style="width: 25px; height: 25px;">
+            </button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="elements">
+            <h1>iPhone</h1>
+            <p>Say hello to the latest generation of iPhone</p>
+            <button>Learn More</button>
+            <img src="iphone.png" class="desk">
+            <img src="iphonemob.png" class="mob">
+        </div>
+    </div>
+
+
+
+    <script>
+        const navLinks = document.querySelectorAll(".nav-link");
+        navLinks.forEach((currentLink) => {
+            const btn = currentLink.querySelector("button");
+            btn.addEventListener("click", function () {
+                currentLink
+                    .querySelector(".link-dropdown")
+                    .classList.toggle("hidden");
+            });
+        });
+
+        const linkNavs = document.querySelectorAll(".link-nav");
+        linkNavs.forEach((currentLink) => {
+            const bnt = currentLink.querySelector("p");
+            bnt.addEventListener("mouseenter", function () {
+                currentLink
+                    .querySelector(".dropdown-link")
+                    .classList.toggle("hidden");
+            });
+        });
+    </script>
+</body>
+
+</html>
